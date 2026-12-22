@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.arabyhost/domains",
+  "title": "ArabyHost Domain Search",
+  "description": "Find available domains and hosting plans, priced in EGP, SAR or USD, with order links. No key.",
+  "websiteUrl": "https://arabyhost.com/en/guides/search-domain-with-ai/",
+  "repository": {
+    "url": "https://github.com/arabyhost/arabyhost-domains-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://panel.arabyhost.com/mcp/domains"
+    }
+  ]
+}

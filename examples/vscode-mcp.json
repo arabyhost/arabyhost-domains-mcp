@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "arabyhost-domains": {
+      "type": "http",
+      "url": "https://panel.arabyhost.com/mcp/domains"
+    }
+  }
+}
