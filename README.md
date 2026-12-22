@@ -77,6 +77,10 @@ curl -s https://panel.arabyhost.com/mcp/domains \
 
 A Python example with no dependencies is in [examples/search.py](examples/search.py).
 
+## What it sends
+
+The plugin talks to one address only, `https://panel.arabyhost.com/mcp/domains`. A call carries what the tool needs: the domain name being searched, the buyer's two-letter country code and, for plans, the kind of hosting. It does not send your conversation, your files or anything that identifies you, and it needs no account. How ArabyHost handles data: [privacy policy](https://arabyhost.com/en/legal/privacy/).
+
 ## Fair use
 
 The search asks the registry live, so please send searches people actually want an answer to. Bulk checking of name lists is limited.
