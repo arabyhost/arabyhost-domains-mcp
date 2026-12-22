@@ -37,6 +37,12 @@ Add a custom connector with the address `https://panel.arabyhost.com/mcp/domains
 codex mcp add arabyhost-domains --url https://panel.arabyhost.com/mcp/domains
 ```
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/arabyhost/arabyhost-domains-mcp
+```
+
 ### Cursor
 
 Put [examples/cursor-mcp.json](examples/cursor-mcp.json) in `~/.cursor/mcp.json`.

@@ -1,0 +1,10 @@
+{
+  "name": "arabyhost-domains",
+  "version": "1.1.0",
+  "description": "Check if a domain name is available and what it costs in Egyptian pounds, Saudi riyals or US dollars. Read only, no key.",
+  "mcpServers": {
+    "arabyhost-domains": {
+      "httpUrl": "https://panel.arabyhost.com/mcp/domains"
+    }
+  }
+}
