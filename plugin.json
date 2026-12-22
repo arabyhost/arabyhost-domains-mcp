@@ -19,5 +19,21 @@
     "egypt",
     "arabic",
     "mcp"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ArabyHost Domains",
+        "shortDescription": "Find a free domain and its price",
+        "longDescription": "Check whether a domain name is free and what it costs to register, renew or transfer, in Egyptian pounds, Saudi riyals or US dollars. Read only: no account, no key, and it cannot buy anything.",
+        "developerName": "ArabyHost",
+        "category": "Productivity",
+        "websiteURL": "https://arabyhost.com/en/guides/search-domain-with-ai/",
+        "privacyPolicyURL": "https://arabyhost.com/en/legal/privacy/",
+        "termsOfServiceURL": "https://arabyhost.com/en/legal/terms/",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
 }
