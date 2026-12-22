@@ -1,8 +1,7 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "arabyhost-domains",
   "version": "1.1.0",
-  "displayName": "ArabyHost Domain Search",
   "description": "Check if a domain name is available and what it costs in Egyptian pounds, Saudi riyals or US dollars, from inside your AI assistant. Read only, no key.",
   "author": {
     "name": "ArabyHost",
@@ -12,8 +11,6 @@
   "homepage": "https://arabyhost.com/en/domain-registration/",
   "repository": "https://github.com/arabyhost/arabyhost-domains-mcp",
   "license": "MIT",
-  "privacyPolicyUrl": "https://arabyhost.com/en/legal/privacy/",
-  "termsOfServiceUrl": "https://arabyhost.com/en/legal/terms/",
   "keywords": [
     "domains",
     "domain-names",
