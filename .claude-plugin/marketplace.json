@@ -1,0 +1,34 @@
+{
+  "name": "arabyhost",
+  "owner": {
+    "name": "ArabyHost",
+    "email": "support@arabyhost.com"
+  },
+  "metadata": {
+    "description": "Plugins from ArabyHost, Arabic web hosting and domains for Egypt and the Gulf."
+  },
+  "plugins": [
+    {
+      "name": "arabyhost-domains",
+      "source": "./",
+      "description": "Check if a domain name is available and what it costs in Egyptian pounds, Saudi riyals or US dollars, from inside your AI assistant. Read only, no key.",
+      "version": "1.1.0",
+      "author": {
+        "name": "ArabyHost"
+      },
+      "homepage": "https://arabyhost.com/en/domain-registration/",
+      "repository": "https://github.com/arabyhost/arabyhost-domains-mcp",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "domains",
+        "domain-names",
+        "domain-search",
+        "web-hosting",
+        "egypt",
+        "arabic",
+        "mcp"
+      ]
+    }
+  ]
+}

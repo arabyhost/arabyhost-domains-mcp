@@ -14,6 +14,15 @@ Prices come back in **Egyptian pounds** for Egypt, **Saudi riyals** for Saudi Ar
 
 ### Claude Code
 
+As a plugin, with a skill that knows how to pick a good name:
+
+```
+/plugin marketplace add arabyhost/arabyhost-domains-mcp
+/plugin install arabyhost-domains@arabyhost
+```
+
+Or the server alone:
+
 ```bash
 claude mcp add --transport http arabyhost-domains https://panel.arabyhost.com/mcp/domains
 ```
