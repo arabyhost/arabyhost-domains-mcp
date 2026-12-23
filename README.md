@@ -51,6 +51,14 @@ Put [examples/cursor-mcp.json](examples/cursor-mcp.json) in `~/.cursor/mcp.json`
 
 Put [examples/vscode-mcp.json](examples/vscode-mcp.json) in `.vscode/mcp.json`.
 
+### OpenCode
+
+```bash
+opencode mcp add arabyhost-domains --global --url https://panel.arabyhost.com/mcp/domains
+```
+
+It works at once: there is nothing to sign in to. For the naming skill, copy [skills/find-a-domain](skills/find-a-domain) to `~/.config/opencode/skills/`.
+
 ## Tools
 
 | Tool | What it answers | Input |
