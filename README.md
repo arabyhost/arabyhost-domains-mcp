@@ -59,6 +59,18 @@ opencode mcp add arabyhost-domains --global --url https://panel.arabyhost.com/mc
 
 It works at once: there is nothing to sign in to. For the naming skill, copy [skills/find-a-domain](skills/find-a-domain) to `~/.config/opencode/skills/`.
 
+### Strands Agents
+
+[examples/strands_agent.py](examples/strands_agent.py) gives a Python agent built with [Strands Agents](https://strandsagents.com) the domain search and the price list:
+
+```python
+from strands.tools.mcp import MCPClient
+
+domains = MCPClient(url="https://panel.arabyhost.com/mcp/domains")
+```
+
+Pass `domains` in the agent's `tools`. The whole guide: [Domain tools for AI agents, with Strands Agents](https://arabyhost.com/en/guides/domain-tools-for-ai-agents/#with-strands-agents).
+
 ## Tools
 
 | Tool | What it answers | Input |
